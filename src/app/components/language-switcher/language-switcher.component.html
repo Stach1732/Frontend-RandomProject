@@ -1,0 +1,7 @@
+<div class="lang-switcher">
+    <button *ngFor="let lang of langService.availableLangs"
+            (click)="changeLang(lang.code)"
+            [class.active]="langService.currentLang === lang.code">
+        {{ lang.label }}
+    </button>
+</div>

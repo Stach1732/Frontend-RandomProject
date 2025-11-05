@@ -1,0 +1,41 @@
+{
+  "COMMON": {
+    "WELCOME": "Stein, Papier, Schere",
+    "USERNAME": "Benutzername",
+    "PASSWORD": "Passwort",
+    "EMAIL": "E-Mail",
+    "LEVEL": "Stufe",
+    "LANGUAGE": "Sprache",
+    "LOGOUT": "Abmelden",
+    "OR": "oder"
+  },
+  "AUTH": {
+    "LOGIN_TITLE": "Anmelden",
+    "REGISTER_TITLE": "Registrieren",
+    "LOGIN_BUTTON": "Einloggen",
+    "REGISTER_BUTTON": "Konto erstellen",
+    "NOT_REGISTERED": "Noch kein Konto?",
+    "ALREADY_REGISTERED": "Schon registriert?",
+    "GO_LOGIN": "Zum Login",
+    "GO_REGISTER": "Zur Registrierung",
+    "SUCCESS_REGISTER": "Registrierung erfolgreich!",
+    "FAILED_REGISTER": "Registrierung fehlgeschlagen. Bitte erneut versuchen.",
+    "FAILED_LOGIN": "Ungültiger Benutzername oder Passwort."
+  },
+  "GAME": {
+    "TITLE": "Stein, Papier, Schere",
+    "PLAY": "Spielen",
+    "ROCK": "Stein",
+    "PAPER": "Papier",
+    "SCISSORS": "Schere",
+    "PLAYING": "Spielt...",
+    "YOU_PLAYED": "Du hast gespielt:",
+    "CPU_PLAYED": "Der Computer spielte:",
+    "RESULT_WIN": "Du hast gewonnen!",
+    "RESULT_LOSE": "Du hast verloren!",
+    "RESULT_DRAW": "Unentschieden!",
+    "ERROR": "Fehler bei der Verbindung mit dem Server."
+  }
+}
+
+

@@ -1,0 +1,16 @@
+<app-language-switcher></app-language-switcher>
+<div class="container">
+    <h2>{{ 'AUTH.LOGIN_TITLE' | translate }}</h2>
+
+    <div><input [(ngModel)]="username" placeholder="{{ 'COMMON.USERNAME' | translate }}" /></div>
+    <div><input [(ngModel)]="password" type="password" placeholder="{{ 'COMMON.PASSWORD' | translate }}" /></div>
+
+    <button (click)="login()">{{ 'AUTH.LOGIN_BUTTON' | translate }}</button>
+
+    <p class="message">{{ message }}</p>
+
+    <p>
+        {{ 'AUTH.NOT_REGISTERED' | translate }}
+        <a routerLink="/register">{{ 'AUTH.GO_REGISTER' | translate }}</a>
+    </p>
+</div>

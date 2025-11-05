@@ -1,0 +1,41 @@
+{
+  "COMMON": {
+    "WELCOME": "Piedra, Papel o Tijeras",
+    "USERNAME": "Usuario",
+    "PASSWORD": "Contraseña",
+    "EMAIL": "Correo electrónico",
+    "LEVEL": "Nivel",
+    "LANGUAGE": "Idioma",
+    "LOGOUT": "Cerrar sesión",
+    "OR": "o"
+  },
+  "AUTH": {
+    "LOGIN_TITLE": "Iniciar sesión",
+    "REGISTER_TITLE": "Registrarse",
+    "LOGIN_BUTTON": "Entrar",
+    "REGISTER_BUTTON": "Crear cuenta",
+    "NOT_REGISTERED": "¿No tienes cuenta?",
+    "ALREADY_REGISTERED": "¿Ya estás registrado?",
+    "GO_LOGIN": "Ir al inicio de sesión",
+    "GO_REGISTER": "Ir al registro",
+    "SUCCESS_REGISTER": "¡Registro exitoso!",
+    "FAILED_REGISTER": "No se pudo registrar. Inténtalo de nuevo.",
+    "FAILED_LOGIN": "Usuario o contraseña incorrectos."
+  },
+  "GAME": {
+    "TITLE": "Piedra, Papel o Tijeras",
+    "PLAY": "Jugar",
+    "ROCK": "Piedra",
+    "PAPER": "Papel",
+    "SCISSORS": "Tijeras",
+    "PLAYING": "Jugando...",
+    "YOU_PLAYED": "Tú jugaste:",
+    "CPU_PLAYED": "La máquina jugó:",
+    "RESULT_WIN": "¡Has ganado!",
+    "RESULT_LOSE": "Has perdido...",
+    "RESULT_DRAW": "¡Empate!",
+    "ERROR": "Error al conectar con el servidor."
+  }
+}
+
+

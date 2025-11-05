@@ -1,0 +1,39 @@
+{
+  "COMMON": {
+    "WELCOME": "Rock, Paper, Scissors",
+    "USERNAME": "Username",
+    "PASSWORD": "Password",
+    "EMAIL": "Email",
+    "LEVEL": "Level",
+    "LANGUAGE": "Language",
+    "LOGOUT": "Logout",
+    "OR": "or"
+  },
+  "AUTH": {
+    "LOGIN_TITLE": "Login",
+    "REGISTER_TITLE": "Register",
+    "LOGIN_BUTTON": "Sign in",
+    "REGISTER_BUTTON": "Sign up",
+    "NOT_REGISTERED": "Don't have an account?",
+    "ALREADY_REGISTERED": "Already have an account?",
+    "GO_LOGIN": "Go to login",
+    "GO_REGISTER": "Go to register",
+    "SUCCESS_REGISTER": "Registration successful!",
+    "FAILED_REGISTER": "Registration failed. Try again.",
+    "FAILED_LOGIN": "Invalid username or password."
+  },
+  "GAME": {
+    "TITLE": "Rock, Paper, Scissors",
+    "PLAY": "Play",
+    "ROCK": "Rock",
+    "PAPER": "Paper",
+    "SCISSORS": "Scissors",
+    "PLAYING": "Playing...",
+    "YOU_PLAYED": "You played:",
+    "CPU_PLAYED": "CPU played:",
+    "RESULT_WIN": "You won!",
+    "RESULT_LOSE": "You lost!",
+    "RESULT_DRAW": "It's a draw!",
+    "ERROR": "Error connecting to the server."
+  }
+}
